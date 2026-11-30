@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand scale anchored at #01b3f9 (500) — change here to update the entire site */
+  --brand-50: #effaff;
+  --brand-100: #dbf3ff;
+  --brand-200: #b8e8ff;
+  --brand-300: #7cd8ff;
+  --brand-400: #38c5ff;
+  --brand-500: #01b3f9;
+  --brand-600: #008fd4;
+  --brand-700: #0071ab;
+  --brand-800: #035f8d;
+  --brand-900: #094f74;
+  --brand-950: #06324d;
+
+  /* Centralized Light-Only Semantic Design Tokens */
+  --background: #ffffff;
+  --foreground: #0f2537;
+  --surface: #f4fafe;
+  --surface-tint: #e8f6fe;
+  --surface-elevated: #ffffff;
+  --muted: #eaf3f9;
+  --muted-foreground: #4c6478;
+  --border: #d4e6f3;
+  --ring: #01b3f9;
+
+  --primary: #01b3f9;
+  --primary-hover: #0098d6;
+  --primary-foreground: #ffffff;
+
+  --secondary: #e3f5fe;
+  --secondary-foreground: #005b8a;
+
+  --accent: #0071ab;
+  --accent-foreground: #ffffff;
+
+  --success: #10b981;
+  --warning: #f59e0b;
+  --destructive: #ef4444;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-tint: var(--surface-tint);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-destructive: var(--destructive);
+
+  --color-brand-50: var(--brand-50);
+  --color-brand-100: var(--brand-100);
+  --color-brand-200: var(--brand-200);
+  --color-brand-300: var(--brand-300);
+  --color-brand-400: var(--brand-400);
+  --color-brand-500: var(--brand-500);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  --color-brand-800: var(--brand-800);
+  --color-brand-900: var(--brand-900);
+  --color-brand-950: var(--brand-950);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
