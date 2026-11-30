@@ -9,6 +9,7 @@ import { MicrosoftEcosystemSection } from "@/components/MicrosoftEcosystemSectio
 import { CaseSolutionsSection } from "@/components/CaseSolutionsSection";
 import { WhyChooseUsSection } from "@/components/WhyChooseUsSection";
 import { ProcessSection } from "@/components/ProcessSection";
+import { TeamSection } from "@/components/TeamSection";
 import { FaqSection } from "@/components/FaqSection";
 import { QuoteSection } from "@/components/QuoteSection";
 import { Footer } from "@/components/Footer";
@@ -31,6 +32,7 @@ export default function Home() {
         <CaseSolutionsSection />
         <WhyChooseUsSection />
         <ProcessSection />
+        <TeamSection />
         <FaqSection />
         <QuoteSection />
       </main>
