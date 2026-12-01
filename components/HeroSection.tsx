@@ -123,7 +123,7 @@ export function HeroSection() {
                 <div className="max-w-2xl">
                   <div className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-background/95 px-3.5 py-1.5 text-xs font-semibold text-brand-700 shadow-xs backdrop-blur-sm">
                     <span className="h-2 w-2 rounded-full bg-primary" />
-                    {/* {slide.badge} */}
+                    {slide.badge}
                   </div>
 
                   <h1 className="mt-5 text-4xl font-bold leading-[1.12] tracking-tight text-foreground sm:text-5xl lg:text-[3.4rem]">
