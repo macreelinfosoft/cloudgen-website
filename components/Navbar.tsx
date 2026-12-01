@@ -5,11 +5,11 @@ import { useState } from "react";
 import Link from "next/link";
 
 const navLinks = [
-  { label: "Services", href: "#services" },
-  { label: "Partners", href: "#partners" },
-  { label: "About", href: "#about" },
-  { label: "Solutions", href: "#solutions" },
-  { label: "FAQ", href: "#faq" },
+  { label: "Services", href: "/services" },
+  { label: "Partners", href: "/#partners" },
+  { label: "About", href: "/about" },
+  { label: "Solutions", href: "/#solutions" },
+  { label: "FAQ", href: "/#faq" },
 ];
 
 /**
@@ -73,24 +73,24 @@ export function Navbar() {
 
           <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
             {navLinks.map((item) => (
-              <a
+              <Link
                 key={item.href}
                 href={item.href}
                 className="text-sm font-medium text-muted-foreground transition-colors hover:text-brand-600"
               >
                 {item.label}
-              </a>
+              </Link>
             ))}
           </nav>
 
           <div className="hidden md:flex">
-            <a
-              href="#quote"
+            <Link
+              href="/#quote"
               className="inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-primary px-5 text-sm font-semibold text-primary-foreground shadow-sm shadow-primary/25 transition-all hover:bg-primary-hover"
             >
               Get A Free Quote
               <span aria-hidden="true">&rarr;</span>
-            </a>
+            </Link>
           </div>
 
           <button
@@ -116,22 +116,22 @@ export function Navbar() {
           <div className="border-t border-border bg-background px-4 py-4 md:hidden">
             <nav className="flex flex-col gap-2" aria-label="Mobile">
               {navLinks.map((item) => (
-                <a
+                <Link
                   key={item.href}
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
                   className="rounded-md px-3 py-2 text-sm font-medium text-foreground hover:bg-surface"
                 >
                   {item.label}
-                </a>
+                </Link>
               ))}
-              <a
-                href="#quote"
+              <Link
+                href="/#quote"
                 onClick={() => setMobileOpen(false)}
                 className="mt-2 inline-flex h-10 items-center justify-center rounded-lg bg-primary px-4 text-sm font-semibold text-primary-foreground"
               >
                 Get A Free Quote
-              </a>
+              </Link>
             </nav>
           </div>
         )}

@@ -42,10 +42,10 @@ export function Footer() {
               Quick Links
             </h3>
             <ul className="mt-4 space-y-2.5 text-xs text-muted-foreground">
-              <li><a href="#services" className="hover:text-brand-700">Services</a></li>
-              <li><a href="#partners" className="hover:text-brand-700">Our Partners</a></li>
-              <li><a href="#about" className="hover:text-brand-700">About CloudGen</a></li>
-              <li><a href="#faq" className="hover:text-brand-700">FAQ</a></li>
+              <li><Link href="/services" className="hover:text-brand-700">Services</Link></li>
+              <li><Link href="/#partners" className="hover:text-brand-700">Our Partners</Link></li>
+              <li><Link href="/about" className="hover:text-brand-700">About CloudGen</Link></li>
+              <li><Link href="/#faq" className="hover:text-brand-700">FAQ</Link></li>
             </ul>
           </div>
 

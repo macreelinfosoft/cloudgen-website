@@ -34,7 +34,7 @@ export function QuoteSection() {
       <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
         {/* Left: Light Photo Frame + Overlapping Brand Quote Card */}
         <div className="relative lg:col-span-7">
-          <div className="relative overflow-hidden rounded-2xl border border-border bg-brand-50 shadow-xl lg:pl-16 lg:py-8">
+          <div className="relative overflow-hidden rounded-2xl border border-border bg-brand-50 shadow-xl lg:px-10 lg:py-8">
             <Image
               src="/images/about-consultation.jpg"
               alt="CloudGen IT consultation"
